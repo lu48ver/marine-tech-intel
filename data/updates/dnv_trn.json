@@ -2,10 +2,23 @@
   "source_id": "dnv_trn",
   "source_name": "DNV Technical & Regulatory News",
   "source_url": "https://www.dnv.com/maritime/technical-regulatory-news/",
-  "last_crawled_at": "2026-11-28T15:20:08+08:00",
-  "last_success_at": "2026-11-28T15:20:08+08:00",
+  "last_crawled_at": "2026-12-01T23:31:33+08:00",
+  "last_success_at": "2026-12-01T23:31:33+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "PSC and extension of statutory certification",
+      "url": "https://www.dnv.com/news/2026/psc-and-extension-of-statutory-certification/",
+      "published_at": "2026-12-01",
+      "summary": "Maritime authorities and the Tokyo MoU have warned against statutory certificate extensions being used as additional trading time. Owners and managers should plan surveys well in advance and be ready to demonstrate the legal basis, vessel itinerary and minimum period required. Get the summarized det",
+      "tags": [
+        "dnv",
+        "class",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-01T23:31:33+08:00"
+    },
     {
       "title": "New pilot transfer requirements – prepare your fleet now",
       "url": "https://www.dnv.com/news/2026/new-pilot-transfer-requirements-prepare-your-fleet-now/",
@@ -185,23 +198,6 @@
       "topic_ids": [],
       "first_seen_at": "2026-07-06T19:11:21+08:00",
       "summary_zh": "國際海事組織（IMO）在第13屆導航、通訊、搜尋與救援小組會議（NCSR 13）中，完成了下一代電子海圖顯示與資訊系統（ECDIS）的實施指導草案。",
-      "importance": "notice",
-      "category": "regulation",
-      "watch_topics": []
-    },
-    {
-      "title": "The IMO sub-committee on navigation, communications, search and rescue (NCSR 13)",
-      "url": "https://www.dnv.com/news/2026/the-imo-sub-committee-on-navigation-communications-search-and-rescue-ncsr13/",
-      "published_at": "2026-06-29",
-      "summary": "The 13th session of the IMO’s Sub-Committee on Navigation, Communications, Search and Rescue (NCSR 13) was held from 22 to 26 June 2026. NCSR 13 advanced maritime digitalization by finalizing draft guidance for the implementation of nextgeneration Electronic Chart Display and Information Systems (EC",
-      "tags": [
-        "dnv",
-        "class",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-07-06T19:11:21+08:00",
-      "summary_zh": "國際海事組織導航、通訊、搜尋與救援小組委員會（NCSR 13）於2026年6月22日至26日召開，並完成了下一代電子海圖顯示與資訊系統（ECDIS）實施的草案指導。",
       "importance": "notice",
       "category": "regulation",
       "watch_topics": []
