@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-01T13:40:45+08:00",
+  "generated_at": "2026-12-04T21:24:43+08:00",
   "model": "google/gemma-4-31b-it:free",
   "themes": [
     {
       "name": "貨物繫固集中檢查 (Cargo Securing CIC)",
-      "why": "Paris 與 Tokyo MoU 將於 2026 年 9 月 1 日至 11 月 30 日聯合執行貨物繫固 CIC，查核是否符合 SOLAS 裝載與綑綁要求，船方需準備經認可的貨物繫固手冊。",
+      "why": "Paris 與 Tokyo MoU 將於 2026 年 9 月 1 日至 11 月 30 日聯合執行貨物繫固 CIC，查核是否符合 SOLAS 裝載與繫固規定，且已公布官方檢查問卷。",
       "articles": [
         {
           "title": "Tokyo MOU Port State Control Committee 37th Meeting in Singapore",
@@ -19,118 +19,94 @@
           "published_at": "2026-08-04"
         },
         {
-          "title": "Paris and Tokyo MoUs launch 2026 Concentrated Inspection Campaign on Cargo Securing",
-          "url": "https://parismou.org/paris-and-tokyo-mous-launch-2026-concentrated-inspection-campaign-on-cargo-securing/",
-          "source": "Paris MoU",
-          "published_at": "2026-08-03"
-        },
-        {
           "title": "Joint Press Release on the Concentrated Inspection Campaign on Cargo Securing",
           "url": "https://www.tokyo-mou.org/press-releases/2026/08/03/joint-press-release-on-the-concentrated-inspection-campaign-on-cargo-securing/",
           "source": "Tokyo MoU",
           "published_at": "2026-08-03"
         },
         {
-          "title": "The 2026 PSC CIC on cargo securing – be prepared",
-          "url": "https://www.dnv.com/news/2026/the-2026-psc-cic-on-cargo-securing/",
+          "title": "Paris and Tokyo MoUs launch 2026 Concentrated Inspection Campaign on Cargo Securing",
+          "url": "https://parismou.org/paris-and-tokyo-mous-launch-2026-concentrated-inspection-campaign-on-cargo-securing/",
+          "source": "Paris MoU",
+          "published_at": "2026-08-03"
+        }
+      ]
+    },
+    {
+      "name": "領港接送設備與程序更新",
+      "why": "SOLAS 修正案引入了新的領港接送 (Pilot Transfer) 要求，船隊需更新設備並確保操作程序符合新規定以提升安全性。",
+      "articles": [
+        {
+          "title": "New pilot transfer requirements – prepare your fleet now",
+          "url": "https://www.dnv.com/news/2026/new-pilot-transfer-requirements-prepare-your-fleet-now/",
           "source": "DNV Technical & Regulatory News",
-          "published_at": "2026-07-29"
+          "published_at": "2026-11-23"
+        },
+        {
+          "title": "Pilot transfer operation: A safer step aboard",
+          "url": "https://gard.no/en/insights/safe-pilot-transfer-operation/",
+          "source": "Gard Insight",
+          "published_at": "2026-10-23"
         }
       ]
     },
     {
-      "name": "節能裝置改裝合約機制",
-      "why": "BIMCO 發布 2026 年節能裝置改裝附加條款，提供船東與租船人在定期租船期間分擔安裝成本、時間及燃料節省效益的法律框架。",
+      "name": "鋰電池運輸安全管理",
+      "why": "針對 IMDG Code 的變更以及 CINS 發布的 SP188 特別規定操作指南，船隊需強化鋰電池運輸的風險管控與操作流程。",
       "articles": [
         {
-          "title": "BIMCO Energy Saving Device Retrofit Addendum available to support vessel efficiency investments",
-          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/21-retrofit-addendum/",
+          "title": "New guidance on IMDG Code changes for vehicles and batteries",
+          "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/10-ev-imdg/",
           "source": "BIMCO News",
-          "published_at": "2026-10-21"
+          "published_at": "2026-11-10"
         },
         {
-          "title": "New BIMCO contracts tackle ship recycling and energy-saving retrofits",
-          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/14-dc-report/",
-          "source": "BIMCO News",
-          "published_at": "2026-10-14"
-        },
-        {
-          "title": "New addendum helps unlock investment in energy-saving retrofits",
-          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/08-retrofit/",
-          "source": "BIMCO News",
-          "published_at": "2026-10-08"
+          "title": "New CINS Operational Guidelines for Lithium-Ion Batteries Shipped Under SP188",
+          "url": "https://gard.no/en/insights/new-cins-operational-guidelines-for-lithium-ion-batteries-shipped-under-sp188/",
+          "source": "Gard Insight",
+          "published_at": "2026-11-04"
         }
       ]
     },
     {
-      "name": "船舶回收合規與標準",
-      "why": "隨著香港公約 (Hong Kong Convention) 生效，BIMCO 更新了 RECYCLECON 全球標準合約，以反映最新的可持續船舶回收實務與規範。",
+      "name": "機艙火災預防與電氣安全",
+      "why": "BIMCO 提醒漏管、絕緣不足及電氣故障等微小缺陷會演變成嚴重機艙火災，且 Gard 案例顯示電氣故障在日常工作中具有致命風險。",
       "articles": [
         {
-          "title": "We have updated RECYCLECON – the global standard contract for sustainable ship recycling",
-          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/21-recyclecon-2026/",
+          "title": "Tanker safety experts share lessons on engine room fires",
+          "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-tanker-fires/",
           "source": "BIMCO News",
-          "published_at": "2026-10-21"
+          "published_at": "2026-11-25"
         },
         {
-          "title": "New BIMCO contracts tackle ship recycling and energy-saving retrofits",
-          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/14-dc-report/",
+          "title": "Electric shock: a hidden danger in everyday shipboard work",
+          "url": "https://gard.no/en/insights/electric-shock-a-hidden-danger-in-everyday-shipboard-work/",
+          "source": "Gard Insight",
+          "published_at": "2026-11-02"
+        },
+        {
+          "title": "Preventing engine room fires before small defects become emergencies",
+          "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/29-engine-fires/",
           "source": "BIMCO News",
-          "published_at": "2026-10-14"
+          "published_at": "2026-10-29"
         }
       ]
     },
     {
-      "name": "駕駛台控制失效與人為因素",
-      "why": "近期事故分析顯示，即便設備運作正常，仍會因控制設定或人為操作導致駕駛台控制失效，在受限水域反應時間僅以秒計，對航行安全構成高風險。",
+      "name": "法定證書展延之合規風險",
+      "why": "Tokyo MoU 與海事主管機關警告船東不得將法定證書 (Statutory Certification) 的展延作為延長貿易時間的手段，將成為 PSC 檢查重點。",
       "articles": [
         {
-          "title": "Loss of bridge control: Human failure is normal - context is key",
-          "url": "https://gard.no/en/insights/loss-of-bridge-control-human-failure-is-normal-context-is-key/",
-          "source": "Gard Insight",
-          "published_at": "2026-10-19"
+          "title": "PSC and extension of statutory certification",
+          "url": "https://www.dnv.com/news/2026/psc-and-extension-of-statutory-certification/",
+          "source": "DNV Technical & Regulatory News",
+          "published_at": "2026-12-01"
         },
         {
-          "title": "Loss of bridge control in functioning systems",
-          "url": "https://gard.no/en/insights/loss-of-bridge-control-in-functioning-systems/",
-          "source": "Gard Insight",
-          "published_at": "2026-09-28"
-        },
-        {
-          "title": "Loss of bridge control: Calling on back-up modes",
-          "url": "https://gard.no/en/insights/loss-of-bridge-control-calling-on-back-up-modes/",
-          "source": "Gard Insight",
-          "published_at": "2026-09-04"
-        }
-      ]
-    },
-    {
-      "name": "區域性水域新法規與風險",
-      "why": "印度擴大沿海水域監管要求，馬來西亞在馬六甲海峽交通分離計劃東側引入新管制海域，且中國水域漁船碰撞事故頻繁，需加強區域避碰措施。",
-      "articles": [
-        {
-          "title": "India introduces new requirements for ships in coastal waters",
-          "url": "https://gard.no/en/insights/india-introduces-new-requirements-for-ships-in-coastal-waters/",
-          "source": "Gard Insight",
-          "published_at": "2026-10-21"
-        },
-        {
-          "title": "Malaysia introduces new regulated sea areas",
-          "url": "https://gard.no/en/insights/malaysia-introduces-new-regulated-sea-areas/",
-          "source": "Gard Insight",
-          "published_at": "2026-10-06"
-        },
-        {
-          "title": "Fish farm claims in China: lessons from a recent court judgement",
-          "url": "https://gard.no/en/insights/fish-farm-claims-in-china-lessons-from-a-recent-court-judgement/",
-          "source": "Gard Insight",
-          "published_at": "2026-09-28"
-        },
-        {
-          "title": "Collisions with fishing vessels: Chinese waters remain a hotspot",
-          "url": "https://gard.no/en/insights/collisions-with-fishing-vessels-chinese-waters-remain-a-hotspot/",
-          "source": "Gard Insight",
-          "published_at": "2026-09-14"
+          "title": "Safety Bulletin 05/26 – Improper extensions of Statutory Certification",
+          "url": "https://www.tokyo-mou.org/press-releases/2026/10/23/safety-bulletin-05-26-improper-extensions-of-statutory-certification/",
+          "source": "Tokyo MoU",
+          "published_at": "2026-10-23"
         }
       ]
     }

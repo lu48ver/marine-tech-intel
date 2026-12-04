@@ -2,8 +2,8 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-01T23:31:27+08:00",
-  "last_success_at": "2026-12-01T23:31:27+08:00",
+  "last_crawled_at": "2026-12-04T21:19:13+08:00",
+  "last_success_at": "2026-12-04T21:19:13+08:00",
   "crawl_status": "success",
   "items": [
     {
@@ -182,17 +182,17 @@
       "watch_topics": []
     },
     {
-      "title": "The US and China port fees: a comparison",
-      "url": "https://gard.no/en/insights/the-us-and-china-port-fees-a-comparison/",
-      "published_at": "2025-10-21",
-      "summary": "The US and China have introduced reciprocal port fees targeting vessels linked to each other’s countries, marking a novel use of port fees as geopolitical tools akin to tariffs. The fees are based on vessel ownership, operation, flag, and place of build, but the regulations contain ambiguities, espe",
+      "title": "Hydrodynamic forces when transiting narrow waterways – don’t lose control",
+      "url": "https://gard.no/en/insights/hydrodynamic-forces-when-transiting-narrow-waterways-dont-lose-control/",
+      "published_at": "2025-09-18",
+      "summary": "Transiting narrow waterways is never routine. Subtle hydrodynamic forces like bank effect, squat, and ship interaction, can quickly turn a controlled passage into a dangerous situation.",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-10-16T12:07:09+08:00"
+      "first_seen_at": "2026-12-04T21:19:13+08:00"
     },
     {
       "title": "Third party requests for verification of bills of lading and other shipping documents",
