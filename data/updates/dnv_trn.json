@@ -2,10 +2,25 @@
   "source_id": "dnv_trn",
   "source_name": "DNV Technical & Regulatory News",
   "source_url": "https://www.dnv.com/maritime/technical-regulatory-news/",
-  "last_crawled_at": "2026-12-04T21:19:19+08:00",
-  "last_success_at": "2026-12-04T21:19:19+08:00",
+  "last_crawled_at": "2026-12-07T15:32:22+08:00",
+  "last_success_at": "2026-12-07T15:32:22+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "IMO MEPC 85: Outline for an adjusted GHG framework",
+      "url": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/",
+      "published_at": "2026-12-04",
+      "summary": "The 85th session of the IMO’s Marine Environment Protection Committee (MEPC 85) further considered how to address concerns regarding the Net-Zero Framework (NZF). The Committee agreed on an outline for an adjusted GHG framework as a platform for continuing negotiations, with a view for adoption in 2",
+      "tags": [
+        "dnv",
+        "class",
+        "regulatory"
+      ],
+      "topic_ids": [
+        "cii_ets"
+      ],
+      "first_seen_at": "2026-12-07T15:32:22+08:00"
+    },
     {
       "title": "PSC and extension of statutory certification",
       "url": "https://www.dnv.com/news/2026/psc-and-extension-of-statutory-certification/",
@@ -183,23 +198,6 @@
       "summary_zh": "2026年7月版DNV船級規則和標準引入了新的船級標記及重大更新，旨在支持海事產業向更可持續和創新的方向轉型。",
       "importance": "notice",
       "category": "machinery",
-      "watch_topics": []
-    },
-    {
-      "title": "New IMO requirements for pilot transfer arrangements",
-      "url": "https://www.dnv.com/news/2026/New-IMO-requirements-for-pilot-transfer-arrangements/",
-      "published_at": "2026-07-01",
-      "summary": "The 13th session of the IMO’s Sub-Committee on Navigation, Communications, Search and Rescue (NCSR 13) was held from 22 to 26 June 2026. NCSR 13 advanced maritime digitalization by finalizing draft guidance for the implementation of nextgeneration Electronic Chart Display and Information Systems (EC",
-      "tags": [
-        "dnv",
-        "class",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-07-06T19:11:21+08:00",
-      "summary_zh": "國際海事組織（IMO）在第13屆導航、通訊、搜尋與救援小組會議（NCSR 13）中，完成了下一代電子海圖顯示與資訊系統（ECDIS）的實施指導草案。",
-      "importance": "notice",
-      "category": "regulation",
       "watch_topics": []
     }
   ]
