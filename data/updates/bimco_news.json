@@ -2,15 +2,80 @@
   "source_id": "bimco_news",
   "source_name": "BIMCO News",
   "source_url": "https://www.bimco.org/news-insights/bimco-news/",
-  "last_crawled_at": "2026-12-07T15:32:23+08:00",
-  "last_success_at": "2026-12-07T15:32:23+08:00",
+  "last_crawled_at": "2026-12-10T22:01:55+08:00",
+  "last_success_at": "2026-12-10T22:01:55+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "Carrying bulk cargoes? Don’t forget the latest amendments to the IMSBC Code become mandatory on 1 January 2027",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/10-imsbc/",
+      "published_at": "2026-12-10",
+      "summary": "Amendment 08-25 to the International Maritime Solid Bulk Cargoes (IMSBC) Code becomes mandatory on 1 January 2027, introducing new cargo schedules and revised requirements for the safe carriage of solid bulk cargoes.",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
+    {
+      "title": "MEPC 85: Work on a global measure resumes",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/09-mepc85/",
+      "published_at": "2026-12-09",
+      "summary": "At the International Maritime Organization's Marine Environment Protection Committee's 85th session (MEPC 85), Member States moved on from whether there should be a global measure to cut greenhouse gas (GHG) emissions from shipping. They are now working on how to design it.By Lars Robert Pedersen, B",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
+    {
+      "title": "MEPC 85 approves four sets of mandatory amendments as well as progressing on other matters",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/09-mepc85-other-news/",
+      "published_at": "2026-12-09",
+      "summary": "Whilst much attention was focussed on mid-term measure on GHG emissions, the 85th meeting of the IMO’s Marine Environment Protection Committee (MEPC 85) approved four sets of mandatory instruments as well as agreeing to move forward on issues related to underwater radiated noise and biodiversity bey",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
+    {
+      "title": "Leadership Perspective: What endures when everything else changes?",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/08-leadership-perspective/",
+      "published_at": "2026-12-08",
+      "summary": "This article by BIMCO Secretary General &amp; CEO David Loosley was originally sent to the CEOs of all BIMCO member companies and organisations on 2 December 2026.",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
+    {
+      "title": "BIMCO supports IMO guidance on managing ammonia effluent on board and ashore",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/08-ammonia/",
+      "published_at": "2026-12-08",
+      "summary": "BIMCO has joined Singapore, South Africa and the Republic of Korea in proposing how IMO should develop guidelines for managing ammonia effluent from ammonia-fuelled ships. The proposal suggests each option being assessed from the point the effluent is generated through to its final destination. Rout",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
     {
       "title": "\"Your membership contribution is £5 and 5 shillings...\"",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/26-marfin-100-years/",
       "published_at": "2026-11-26",
-      "summary": "It’s not every day that we can help celebrate a member’s 100th anniversary in business – and what’s more, 100 years of BIMCO membership. \nMarfin Management, based in Monaco, manages and operates nine handy and supramax ships, all named after their founder, Ante Topić. And while the past has formed t",
+      "summary": "It’s not every day that we can help celebrate a member’s 100th anniversary in business – and what’s more, 100 years of BIMCO membership.&nbsp;\nMarfin Management, based in Monaco, manages and operates nine handy and supramax ships, all named after their founder, Ante Topić. And while the past has for",
       "tags": [
         "bimco",
         "industry",
@@ -36,7 +101,7 @@
       "title": "Tanker safety experts share lessons on engine room fires",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-tanker-fires/",
       "published_at": "2026-11-25",
-      "summary": "Small defects can turn into serious engine room fires. That was the main message when members of BIMCO's Tanker Safety Network met on 29 October 2026. \nThe meeting was chaired by Abhijith Balakrishnan of Scorpio Group, with Pranesh Kumar of Hafnia as co-chair. Nitin Chawla of Scorpio gave a presenta",
+      "summary": "Small defects can turn into serious engine room fires. That was the main message when members of BIMCO's Tanker Safety Network met on 29 October 2026.&nbsp;\nThe meeting was chaired by Abhijith Balakrishnan of Scorpio Group, with Pranesh Kumar of Hafnia as co-chair. Nitin Chawla of Scorpio gave a pre",
       "tags": [
         "bimco",
         "industry",
@@ -114,7 +179,7 @@
       "title": "LAYUPMAN revision reaches key milestone in London",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/11-layupman/",
       "published_at": "2026-11-11",
-      "summary": "After months of online drafting sessions, BIMCO’s LAYUPMAN revision subcommittee met in person at the London offices of the International Transport Intermediaries Club (ITIC) for two days of intensive discussions, bringing the revised agreement  closer to completion. \nLAYUPMAN, BIMCO’s standard agre",
+      "summary": "After months of online drafting sessions, BIMCO’s LAYUPMAN revision subcommittee met in person at the London offices of the International Transport Intermediaries Club (ITIC) for two days of intensive discussions, bringing the revised agreement &nbsp;closer to completion.&nbsp;\nLAYUPMAN, BIMCO’s sta",
       "tags": [
         "bimco",
         "industry",
@@ -127,7 +192,7 @@
       "title": "New guidance on IMDG Code changes for vehicles and batteries",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/10-ev-imdg/",
       "published_at": "2026-11-10",
-      "summary": "We have added guidance on changes to the International Maritime Dangerous Goods (IMDG) Code. A member login is required to read the guidance.\nThe article outlines what Amendment 43-26 means for vehicle shipments and battery cargoes, helping members identify areas to review ahead of implementation.",
+      "summary": "We have added guidance on changes to the International Maritime Dangerous Goods (IMDG) Code. A member login is required to read the guidance.\nThe article outlines what Amendment 43-26 means for vehicle shipments and battery cargoes, helping members identify areas to review ahead of implementation.&n",
       "tags": [
         "bimco",
         "industry",
@@ -135,73 +200,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-11-13T14:06:54+08:00"
-    },
-    {
-      "title": "BIMCO co-sponsors proposal to focus CII on fuel consumption while ships are under way",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/06-cii-imo/",
-      "published_at": "2026-11-06",
-      "summary": "BIMCO has co-sponsored a proposal to the International Maritime Organization (IMO) to use new fuel consumption data to reassess and recalibrate the Carbon Intensity Indicator (CII) reference lines. The proposal aims to make CII ratings better reflect each ship’s operational efficiency by focusing on",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [
-        "cii_ets"
-      ],
-      "first_seen_at": "2026-11-07T13:35:17+08:00"
-    },
-    {
-      "title": "IMO launches survey on Maritime Single Windows",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/04-imo-msw-survey/",
-      "published_at": "2026-11-04",
-      "summary": "The IMO has launched a survey with the view to gathering information on the level of implementation and use of Maritime Single Window (MSW) systems to better understand the impact of MSW implementation on the administrative workload of maritime stakeholders and users.",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-07T13:35:17+08:00"
-    },
-    {
-      "title": "Tripartite 2026 focuses on practical steps towards the next generation of ships",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/02-tripartite/",
-      "published_at": "2026-11-02",
-      "summary": "Regulatory clarity, decarbonisation and digitalisation were central to discussions as more than 85 representatives of shipbuilders, shipowners and classification societies, together with invited observers, met in Tokyo on 28–29 October for Tripartite 2026. BIMCO was this year’s organising associatio",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-04T13:49:43+08:00"
-    },
-    {
-      "title": "Preventing engine room fires before small defects become emergencies",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/29-engine-fires/",
-      "published_at": "2026-10-29",
-      "summary": "BIMCO’s Tanker Safety Network recently examined how leaking pipes, inadequate insulation and electrical faults can develop into serious fires.\nMembers shared practical experience and discussed the maintenance, technology and organisational support needed to reduce the risk.",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-31T13:03:37+08:00"
-    },
-    {
-      "title": "New industry frameworks set out to cut duplicated emissions reporting",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/10/27-emissions/",
-      "published_at": "2026-10-27",
-      "summary": "Two voluntary frameworks released today by a BIMCO-chaired industry working group give shipowners and operators a common way to share vessel operational and emissions data, so the same information no longer has to be mapped, entered and checked several times over.",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-28T13:08:53+08:00"
     }
   ]
 }

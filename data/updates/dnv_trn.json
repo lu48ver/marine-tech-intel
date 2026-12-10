@@ -2,10 +2,23 @@
   "source_id": "dnv_trn",
   "source_name": "DNV Technical & Regulatory News",
   "source_url": "https://www.dnv.com/maritime/technical-regulatory-news/",
-  "last_crawled_at": "2026-12-07T15:32:22+08:00",
-  "last_success_at": "2026-12-07T15:32:22+08:00",
+  "last_crawled_at": "2026-12-10T22:01:54+08:00",
+  "last_success_at": "2026-12-10T22:01:54+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "IMO adopts amendments to the BWM convention and revises the BWMS code",
+      "url": "https://www.dnv.com/news/2026/imo-adopts-amendments-to-the-bwm-convention-and-revises-the-bwms-code/",
+      "published_at": "2026-12-09",
+      "summary": "The amendments to the Ballast Water Management (BWM) Convention represent an important milestone in the IMO’s comprehensive review of the Convention. For shipowners and managers, attention should now turn to the implementation dates for existing ships and the transitional arrangements for future BWM",
+      "tags": [
+        "dnv",
+        "class",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:54+08:00"
+    },
     {
       "title": "IMO MEPC 85: Outline for an adjusted GHG framework",
       "url": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/",
@@ -179,23 +192,6 @@
       "topic_ids": [],
       "first_seen_at": "2026-07-08T10:46:45+08:00",
       "summary_zh": "鍋爐管在熱傳遞和維持海洋鍋爐壓力完整性方面扮演關鍵角色。當發生洩漏時，需要仔細評估以防止次級損壞。此技術新聞提供了關於修復的類別接受標準的指導。",
-      "importance": "notice",
-      "category": "machinery",
-      "watch_topics": []
-    },
-    {
-      "title": "Now available: The July 2026 edition of the DNV class rules and standards for ship and offshore",
-      "url": "https://www.dnv.com/news/2026/standards-now-available-the-july-2026-edition-of-the-dnv-class-rules-and-standards-for-ship-and-offshore/",
-      "published_at": "2026-07-02",
-      "summary": "The July 2026 edition introduces new class notations and significant updates designed to support the maritime industry’s ongoing transition towards greater sustainability and innovation. This news highlights the key changes introduced in the new edition.",
-      "tags": [
-        "dnv",
-        "class",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-07-06T19:11:21+08:00",
-      "summary_zh": "2026年7月版DNV船級規則和標準引入了新的船級標記及重大更新，旨在支持海事產業向更可持續和創新的方向轉型。",
       "importance": "notice",
       "category": "machinery",
       "watch_topics": []

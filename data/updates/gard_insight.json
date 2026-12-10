@@ -2,10 +2,23 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-07T15:32:16+08:00",
-  "last_success_at": "2026-12-07T15:32:16+08:00",
+  "last_crawled_at": "2026-12-10T22:01:49+08:00",
+  "last_success_at": "2026-12-10T22:01:49+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "Managing heavy weather risks: Learning from accidents",
+      "url": "https://gard.no/en/insights/managing-heavy-weather-risks-learning-from-accidents/",
+      "published_at": "2026-12-09",
+      "summary": "As we look ahead to the northern winter storm season, it's a good time to look back at what can be learnt from accidents involving heavy weather. Investigations remind us of the importance of preparation, timely decisions, and effective support between ship and shore. Gard's four-part series on mana",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:49+08:00"
+    },
     {
       "title": "Fatigue at sea: Looking beyond rest hours",
       "url": "https://gard.no/en/insights/fatigue-at-sea-looking-beyond-rest-hours/",
@@ -85,60 +98,6 @@
       "first_seen_at": "2026-10-25T12:13:00+08:00"
     },
     {
-      "title": "India introduces new requirements for ships in coastal waters",
-      "url": "https://gard.no/en/insights/india-introduces-new-requirements-for-ships-in-coastal-waters/",
-      "published_at": "2026-10-21",
-      "summary": "Foreign ships calling at Indian ports, operating in Indian coastal waters or transiting those waters may fall within an expanded regulatory regime. A transition period applies to specified additional requirements until 1 April 2027.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-22T12:15:45+08:00"
-    },
-    {
-      "title": "New Fire Drill Guidelines for Vehicle Carrying Vessels",
-      "url": "https://gard.no/en/insights/new-fire-drill-guidelines-for-vehicle-carrying-vessels/",
-      "published_at": "2026-10-20",
-      "summary": "The Vehicle Carrier Safety Forum (VCSF) has published Fire Drill Guidelines for Vehicle Carrying Vessels, providing operators with a structured framework for the development and conduct of fire response drills on board vehicles carrying vessels.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-22T12:15:45+08:00"
-    },
-    {
-      "title": "Loss of bridge control: Human failure is normal - context is key",
-      "url": "https://gard.no/en/insights/loss-of-bridge-control-human-failure-is-normal-context-is-key/",
-      "published_at": "2026-10-19",
-      "summary": "When bridge control is lost in a functioning system, it can be easy to blame human error. But accidents rarely happen because of one mistake alone. Procedures, system design, fatigue, workload, communication and established ways of working can all set people up to fail. Understanding context is key ",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-22T12:15:45+08:00"
-    },
-    {
-      "title": "Hydrogen sulphide: The hidden danger outside enclosed spaces",
-      "url": "https://gard.no/en/insights/hydrogen-sulphide-the-hidden-danger-outside-enclosed-spaces/",
-      "published_at": "2026-10-14",
-      "summary": "Hydrogen sulphide (H₂S) is well recognised as one of the most dangerous hazards associated with enclosed spaces on board ships. However, recent casualty investigations demonstrate that the greatest danger may arise before anyone enters the space.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [
-        "gas_detector"
-      ],
-      "first_seen_at": "2026-10-16T12:07:09+08:00"
-    },
-    {
       "title": "Malaysia introduces new regulated sea areas",
       "url": "https://gard.no/en/insights/malaysia-introduces-new-regulated-sea-areas/",
       "published_at": "2026-10-06",
@@ -150,19 +109,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-10-07T13:28:16+08:00"
-    },
-    {
-      "title": "Fish farm claims in China: lessons from a recent court judgement",
-      "url": "https://gard.no/en/insights/fish-farm-claims-in-china-lessons-from-a-recent-court-judgement/",
-      "published_at": "2026-09-28",
-      "summary": "Fish farm contact incidents remain a recurring issue for vessels trading to Chinese coastal waters. Traditionally, such claims can be difficult for owners to defend, particularly where liability is argued from the mere fact that a vessel entered an aquaculture area. A recent Chinese maritime court j",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-01T13:22:17+08:00"
     },
     {
       "title": "Collisions with fishing vessels: Chinese waters remain a hotspot",
@@ -180,6 +126,62 @@
       "importance": "notice",
       "category": "safety",
       "watch_topics": []
+    },
+    {
+      "title": "Heavy weather risks at anchor, waiting off and entering port",
+      "url": "https://gard.no/en/insights/heavy-weather-risks-at-anchor-waiting-off-and-entering-port/",
+      "published_at": "2026-03-24",
+      "summary": "In the last of our series on heavy weather risks, this article turns to port arrival and entry scenarios, which remain a vulnerable phase of a voyage. If heavy weather strikes in this phase there are heightened risks to be managed.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:49+08:00"
+    },
+    {
+      "title": "Heavy weather at sea: managing risks on passage",
+      "url": "https://gard.no/en/insights/heavy-weather-at-sea-managing-risks-on-passage/",
+      "published_at": "2026-03-05",
+      "summary": "Continuing our series on heavy weather risks, this article turns to the sea passage, when vessels may be more exposed to sustained or deteriorating conditions. We examine scenarios, decision points and operational pressures  that can turn heavy weather into a potential casualty.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:49+08:00",
+      "summary_zh": "在海上航行中，船隻可能面臨持續或惡化的天氣條件。本文探討了可能導致重型天氣成為潛在事故的情境、決策點和操作壓力。",
+      "importance": "notice",
+      "category": "safety",
+      "watch_topics": []
+    },
+    {
+      "title": "Heavy weather risks in and leaving port",
+      "url": "https://gard.no/en/insights/heavy-weather-risks-in-and-leaving-port/",
+      "published_at": "2026-02-19",
+      "summary": "Heavy weather poses significant risks for vessels in port, from mooring failures to challenges in safe departure. Investigations show how quickly situations can escalate, with serious consequences for the ship and those onboard.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:49+08:00"
+    },
+    {
+      "title": "Riding the storm: Managing heavy weather risks",
+      "url": "https://gard.no/en/insights/riding-the-storm-managing-heavy-weather-risks/",
+      "published_at": "2026-02-10",
+      "summary": "As storm seasons intensify and climate change drives more extreme maritime weather, it is increasingly important to manage heavy weather risks. This article – the first in a series – explores the operational factors relevant to keeping ships and those on board out of harm’s way.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-10T22:01:49+08:00"
     },
     {
       "title": "Hydrodynamic forces when transiting narrow waterways – don’t lose control",
