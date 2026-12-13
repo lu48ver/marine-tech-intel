@@ -2,10 +2,23 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-10T22:01:49+08:00",
-  "last_success_at": "2026-12-10T22:01:49+08:00",
+  "last_crawled_at": "2026-12-13T20:55:16+08:00",
+  "last_success_at": "2026-12-13T20:55:16+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "Rejected bagged cargo: When there is nowhere to go",
+      "url": "https://gard.no/en/insights/rejected-bagged-cargo-when-there-is-nowhere-to-go/",
+      "published_at": "2026-12-11",
+      "summary": "When cargo is rejected at the discharge port and still not formally abandoned, shipowners may find themselves in a challenging situation. A recent Gard case involving damaged rice shows how quickly the situation can become complicated, and why early action is essential to finding a safe and lawful s",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-13T20:55:16+08:00"
+    },
     {
       "title": "Managing heavy weather risks: Learning from accidents",
       "url": "https://gard.no/en/insights/managing-heavy-weather-risks-learning-from-accidents/",
@@ -96,19 +109,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-10-25T12:13:00+08:00"
-    },
-    {
-      "title": "Malaysia introduces new regulated sea areas",
-      "url": "https://gard.no/en/insights/malaysia-introduces-new-regulated-sea-areas/",
-      "published_at": "2026-10-06",
-      "summary": "Malaysia has introduced two new regulated sea areas near the eastern approaches to the Traffic Separation Scheme in the Straits of Malacca and Singapore. The regulations affect routing, anchoring, speed, cargo transfer and bunkering operations.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-07T13:28:16+08:00"
     },
     {
       "title": "Collisions with fishing vessels: Chinese waters remain a hotspot",

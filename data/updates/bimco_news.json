@@ -2,8 +2,8 @@
   "source_id": "bimco_news",
   "source_name": "BIMCO News",
   "source_url": "https://www.bimco.org/news-insights/bimco-news/",
-  "last_crawled_at": "2026-12-10T22:01:55+08:00",
-  "last_success_at": "2026-12-10T22:01:55+08:00",
+  "last_crawled_at": "2026-12-13T20:55:23+08:00",
+  "last_success_at": "2026-12-13T20:55:23+08:00",
   "crawl_status": "success",
   "items": [
     {
@@ -18,6 +18,19 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-12-10T22:01:55+08:00"
+    },
+    {
+      "title": "MEPC 85 adopts ballast water amendments and sets a timetable for shipowners",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/10-ballast/",
+      "published_at": "2026-12-10",
+      "summary": "Shipowners can now plan updates to their ballast water management plans and certificates around each ship’s survey cycle. MEPC 85 also approved draft changes to how ballast water management systems are tested.",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-13T20:55:23+08:00"
     },
     {
       "title": "MEPC 85: Work on a global measure resumes",
@@ -180,19 +193,6 @@
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/11-layupman/",
       "published_at": "2026-11-11",
       "summary": "After months of online drafting sessions, BIMCO’s LAYUPMAN revision subcommittee met in person at the London offices of the International Transport Intermediaries Club (ITIC) for two days of intensive discussions, bringing the revised agreement &nbsp;closer to completion.&nbsp;\nLAYUPMAN, BIMCO’s sta",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-13T14:06:54+08:00"
-    },
-    {
-      "title": "New guidance on IMDG Code changes for vehicles and batteries",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/10-ev-imdg/",
-      "published_at": "2026-11-10",
-      "summary": "We have added guidance on changes to the International Maritime Dangerous Goods (IMDG) Code. A member login is required to read the guidance.\nThe article outlines what Amendment 43-26 means for vehicle shipments and battery cargoes, helping members identify areas to review ahead of implementation.&n",
       "tags": [
         "bimco",
         "industry",
