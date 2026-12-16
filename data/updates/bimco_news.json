@@ -2,10 +2,49 @@
   "source_id": "bimco_news",
   "source_name": "BIMCO News",
   "source_url": "https://www.bimco.org/news-insights/bimco-news/",
-  "last_crawled_at": "2026-12-13T20:55:23+08:00",
-  "last_success_at": "2026-12-13T20:55:23+08:00",
+  "last_crawled_at": "2026-12-16T19:32:59+08:00",
+  "last_success_at": "2026-12-16T19:32:59+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "BIMCO submits papers to IMO PPR",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/16-ppr-submissions/",
+      "published_at": "2026-12-16",
+      "summary": "BIMCO has submitted three papers to the 14th session of the IMO Sub-Committee on Pollution Prevention and Response (PPR 14). PPR will be the leading committee at the IMO to learn from the early implementation of the Hong Kong Convention (HKC) and to, in a following stage, draft, assess and potential",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-16T19:32:59+08:00"
+    },
+    {
+      "title": "eBL use passes 50%, but paper still dominates daily trade",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/16-fit-alliance-ebl-survey/",
+      "published_at": "2026-12-16",
+      "summary": "More than half of the respondents to the 2026 FIT Alliance eBL survey now use electronic bills of lading (eBLs), but among those who provided figures, around half report that eBLs account for less than 5% of the bills of lading they issue. Awareness of eBLs is high and respondents recognise the bene",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-16T19:32:59+08:00"
+    },
+    {
+      "title": "An even broader course portfolio for BIMCO Training in 2027",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/15-training-2027/",
+      "published_at": "2026-12-15",
+      "summary": "As the year draws to a close, the Training team looks back on a productive 2026. Having delivered close to 100 courses in 18 countries for more than 2,100 participants from all over the world, we are already looking forward to what comes next.In 2027, our full course portfolio continues, covering a ",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-16T19:32:59+08:00"
+    },
     {
       "title": "Carrying bulk cargoes? Don’t forget the latest amendments to the IMSBC Code become mandatory on 1 January 2027",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/10-imsbc/",
@@ -161,45 +200,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-11-19T14:56:16+08:00"
-    },
-    {
-      "title": "GENCON 2022 now available in Traditional Chinese",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/17-gencon-2022-hk-chinese/",
-      "published_at": "2026-11-17",
-      "summary": "To support Chinese-speaking users worldwide, the Hong Kong Chamber of Shipping and BIMCO have jointly released the GENCON 2022 Chinese (Hong Kong) Edition which was launched during Hong Kong Maritime Week 2026.\nThis initiative is designed to raise awareness of BIMCO's contractual work, encourage the",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-19T14:56:16+08:00"
-    },
-    {
-      "title": "Making underwater radiated noise measurement practical for the world fleet",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/12-imo-urn/",
-      "published_at": "2026-11-12",
-      "summary": "Along with ICS, IPTA and RINA, we have co-sponsored a proposal to MEPC 85 aimed at making underwater radiated noise (URN) measurement practical and affordable for the world fleet.\nThe IMO’s Revised Guidelines (MEPC.1/Circ.906/Rev.1) prefer direct measurement to establish a ship’s URN baseline, and c",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-13T14:06:54+08:00"
-    },
-    {
-      "title": "LAYUPMAN revision reaches key milestone in London",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/11-layupman/",
-      "published_at": "2026-11-11",
-      "summary": "After months of online drafting sessions, BIMCO’s LAYUPMAN revision subcommittee met in person at the London offices of the International Transport Intermediaries Club (ITIC) for two days of intensive discussions, bringing the revised agreement &nbsp;closer to completion.&nbsp;\nLAYUPMAN, BIMCO’s sta",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-13T14:06:54+08:00"
     }
   ]
 }

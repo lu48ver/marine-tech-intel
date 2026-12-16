@@ -2,10 +2,23 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-13T20:55:16+08:00",
-  "last_success_at": "2026-12-13T20:55:16+08:00",
+  "last_crawled_at": "2026-12-16T19:32:54+08:00",
+  "last_success_at": "2026-12-16T19:32:54+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "Scrap metal cargo fires: a growing concern",
+      "url": "https://gard.no/en/insights/scrap-metal-cargo-fires-a-growing-concern/",
+      "published_at": "2026-12-15",
+      "summary": "Scrap metal cargo fires appear to be increasing, not just in frequency. These fires can quickly escalate, posing risks to people, vessels, ports and the environment.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-16T19:32:54+08:00"
+    },
     {
       "title": "Rejected bagged cargo: When there is nowhere to go",
       "url": "https://gard.no/en/insights/rejected-bagged-cargo-when-there-is-nowhere-to-go/",
@@ -98,33 +111,20 @@
       "first_seen_at": "2026-11-04T13:49:31+08:00"
     },
     {
-      "title": "Pilot transfer operation: A safer step aboard",
-      "url": "https://gard.no/en/insights/safe-pilot-transfer-operation/",
-      "published_at": "2026-10-23",
-      "summary": "Safe pilot transfer operations depend on both correct procedures and fit-for-purpose equipment. New SOLAS requirements entering into force in 2028 will introduce mandatory performance standards for pilot transfer arrangements, and some existing installations may require physical modifications. Ship ",
+      "title": "Beyond Specification: Bunker Claims Insights, Early 2026",
+      "url": "https://gard.no/en/insights/beyond-specification-bunker-claims-insights-early-2026/",
+      "published_at": "2026-06-19",
+      "summary": "Between January and May 2026, Gard handled over 70 bunker-related claims - a 50% increase on the same period last year. Almost all involved fuel quality, and the pattern has sharpened since the Middle East conflict escalated in late February.",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-10-25T12:13:00+08:00"
-    },
-    {
-      "title": "Collisions with fishing vessels: Chinese waters remain a hotspot",
-      "url": "https://gard.no/en/insights/collisions-with-fishing-vessels-chinese-waters-remain-a-hotspot/",
-      "published_at": "2026-09-14",
-      "summary": "Gard’s claims data shows that half of 65 collisions involving fishing vessels occurred in Chinese waters. The risk is particularly high when seasonal fishing bans are lifted, and large numbers of fishing vessels return to sea.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-10-31T13:03:29+08:00",
-      "summary_zh": "Gard理賠數據顯示，65起涉及漁船碰撞事故中有半數發生於中國水域。禁漁期結束後大量漁船同時出海，碰撞風險尤高。船隊航行於該區應提高警覺並加強瞭望與避碰措施。",
+      "first_seen_at": "2026-12-16T19:32:54+08:00",
+      "summary_zh": "在2026年1月至5月期間，Gard處理了超過70宗與燃料相關的索賠，較去年同期增加了50%。幾乎所有索賠均涉及燃料質量，自2月底中東衝突升級以來，這一趨勢更加明顯。",
       "importance": "notice",
-      "category": "safety",
+      "category": "fuel",
       "watch_topics": []
     },
     {

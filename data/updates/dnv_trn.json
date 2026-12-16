@@ -2,10 +2,23 @@
   "source_id": "dnv_trn",
   "source_name": "DNV Technical & Regulatory News",
   "source_url": "https://www.dnv.com/maritime/technical-regulatory-news/",
-  "last_crawled_at": "2026-12-13T20:55:22+08:00",
-  "last_success_at": "2026-12-13T20:55:22+08:00",
+  "last_crawled_at": "2026-12-16T19:32:58+08:00",
+  "last_success_at": "2026-12-16T19:32:58+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "China MSA increasing focus on ISM code implementation",
+      "url": "https://www.dnv.com/news/2026/china-msa-increasing-focus-on-ism-code-implementation/",
+      "published_at": "2026-12-09",
+      "summary": "The China Maritime Safety Administration (China MSA, port state control) has recently issued several safety management guidelines. The initiative places particular emphasis on strengthening the practical link between shipboard operations and shore-based safety management. A summary follows below.",
+      "tags": [
+        "dnv",
+        "class",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-16T19:32:58+08:00"
+    },
     {
       "title": "IMO adopts amendments to the BWM convention and revises the BWMS code",
       "url": "https://www.dnv.com/news/2026/imo-adopts-amendments-to-the-bwm-convention-and-revises-the-bwms-code/",
@@ -177,23 +190,6 @@
       "summary_zh": "IMO 第三屆實施工具小組第12次會議於2026年7月20日至24日召開，啟動了對ISM準則的全面修訂，並持續更新檢查指導方針。",
       "importance": "notice",
       "category": "regulation",
-      "watch_topics": []
-    },
-    {
-      "title": "Boiler tube plugging – class requirements",
-      "url": "https://www.dnv.com/news/2026/boiler-tube-plugging-class-requirements/",
-      "published_at": "2026-07-06",
-      "summary": "Boiler tubes play a critical role in both heat transfer and in maintaining the pressure integrity of marine boilers. When leaks occur, careful evaluation is required to prevent secondary damage. This technical news provides guidance on class acceptance criteria, including the assessment of repair fe",
-      "tags": [
-        "dnv",
-        "class",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-07-08T10:46:45+08:00",
-      "summary_zh": "鍋爐管在熱傳遞和維持海洋鍋爐壓力完整性方面扮演關鍵角色。當發生洩漏時，需要仔細評估以防止次級損壞。此技術新聞提供了關於修復的類別接受標準的指導。",
-      "importance": "notice",
-      "category": "machinery",
       "watch_topics": []
     }
   ]
