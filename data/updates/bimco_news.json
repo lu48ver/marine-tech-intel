@@ -2,10 +2,49 @@
   "source_id": "bimco_news",
   "source_name": "BIMCO News",
   "source_url": "https://www.bimco.org/news-insights/bimco-news/",
-  "last_crawled_at": "2026-12-16T19:32:59+08:00",
-  "last_success_at": "2026-12-16T19:32:59+08:00",
+  "last_crawled_at": "2026-12-19T12:44:52+08:00",
+  "last_success_at": "2026-12-19T12:44:52+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "IMO submission on practical implementation of local restrictions on grey water discharges",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/18-imo-grey-water/",
+      "published_at": "2026-12-18",
+      "summary": "A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can't hold grey water on board. In a paper to PPR 14, India and BIMCO call for local rules that allow realistic retention planning and are backed by adequate recepti",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-19T12:44:52+08:00"
+    },
+    {
+      "title": "Carrying dangerous goods? Prepare for the IMDG Code Amendment 43-26",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/18-imdg/",
+      "published_at": "2026-12-18",
+      "summary": "Amendment 43-26 introduces changes across several areas of the IMDG Code that may affect members carrying dangerous goods by sea.  Our guidance is now available to help members prepare for voluntary application from 1 January 2027.",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-19T12:44:52+08:00"
+    },
+    {
+      "title": "BIMCO ship recycling alliance 2026 review: HKC from policy to practice",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/17-ship-recycling-alliance/",
+      "published_at": "2026-12-17",
+      "summary": "When we marked the Alliance's first anniversary, the Hong Kong Convention (HKC) had been in force for less than five months. This year was the first full year of the Convention in operation, and the question has shifted. The debate is no longer only about whether the HKC can work. It is about making",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-19T12:44:52+08:00"
+    },
     {
       "title": "BIMCO submits papers to IMO PPR",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/16-ppr-submissions/",
@@ -161,45 +200,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-11-28T15:20:09+08:00"
-    },
-    {
-      "title": "New clause available for tanker ship-to-ship transfers and special operations",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-sts-clause/",
-      "published_at": "2026-11-25",
-      "summary": "We have published a new standard clause for ship-to-ship transfers and other transfer operations involving tankers and gas tankers.\nThe BIMCO Tanker Ship-to-Ship Transfer and Special Operations Clause 2026 provides a contractual framework for allocating the operational responsibilities, costs and ri",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-25T15:59:08+08:00"
-    },
-    {
-      "title": "BIMCO regrets European Parliament vote to exclude Indian yards",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-eu-vote/",
-      "published_at": "2026-11-25",
-      "summary": "BIMCO is concerned by the European Parliament’s decision on 25 November to reject the inclusion of two Indian yards on the European List of ship recycling facilities. The two yards have undergone an extensive, independent inspection process carried out by the EU Commission, the results of which are ",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-28T15:20:09+08:00"
-    },
-    {
-      "title": "BIMCO-initiated proposal for an ISO methodology on shipbuilding emissions enters the ISO process",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/18-iso/",
-      "published_at": "2026-11-18",
-      "summary": "A proposed ISO Technical Specification would set a common way to calculate greenhouse gas (GHG) emissions from building a ship. We invite experts to help shape it through their national standards body.\nA proposal for a new ISO project has been submitted to the International Organization for Standard",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-19T14:56:16+08:00"
     }
   ]
 }

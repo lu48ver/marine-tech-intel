@@ -2,10 +2,23 @@
   "source_id": "dnv_trn",
   "source_name": "DNV Technical & Regulatory News",
   "source_url": "https://www.dnv.com/maritime/technical-regulatory-news/",
-  "last_crawled_at": "2026-12-16T19:32:58+08:00",
-  "last_success_at": "2026-12-16T19:32:58+08:00",
+  "last_crawled_at": "2026-12-19T12:44:51+08:00",
+  "last_success_at": "2026-12-19T12:44:51+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "IMO MSC 112: Regulatory clarity for gas as cargo and fuel",
+      "url": "https://www.dnv.com/news/2026/imo-msc-112-regulatory-clarity-for-gas-as-cargo-and-fuel/",
+      "published_at": "2026-12-18",
+      "summary": "The 112th session of the IMO Maritime Safety Committee (MSC 112) was held from 14 to 18 December 2026. Key outcomes include amendments clarifying requirements for gas carriers and ships using gaseous fuels, a framework for an autonomous ships experience-building phase, and guidelines for implementin",
+      "tags": [
+        "dnv",
+        "class",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-19T12:44:51+08:00"
+    },
     {
       "title": "China MSA increasing focus on ISM code implementation",
       "url": "https://www.dnv.com/news/2026/china-msa-increasing-focus-on-ism-code-implementation/",
@@ -173,23 +186,6 @@
       "summary_zh": "2026年的港口國家控制集中檢查活動將於9月1日至11月30日進行，重點將放在貨物固定上。請做好準備。",
       "importance": "action",
       "category": "psc",
-      "watch_topics": []
-    },
-    {
-      "title": "IMO III 12: Initiation of ISM implementation guidelines revision and progression of survey requirements revision",
-      "url": "https://www.dnv.com/news/2026/imo-iii-12-initiation-of-ism-implementation-guidelines-revision-and-progression-of-survey-requirements-revision/",
-      "published_at": "2026-07-27",
-      "summary": "The 12th session of the IMO Sub-Committee on Implementation of IMO Instruments (III 12) took place on 20–24 July 2026. The Sub-Committee initiated the comprehensive revision of the guidelines on the implementation of the ISM Code by Administrations and companies, continued updates to the “Survey Gui",
-      "tags": [
-        "dnv",
-        "class",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-07-31T11:34:18+08:00",
-      "summary_zh": "IMO 第三屆實施工具小組第12次會議於2026年7月20日至24日召開，啟動了對ISM準則的全面修訂，並持續更新檢查指導方針。",
-      "importance": "notice",
-      "category": "regulation",
       "watch_topics": []
     }
   ]
