@@ -2,10 +2,88 @@
   "source_id": "bimco_news",
   "source_name": "BIMCO News",
   "source_url": "https://www.bimco.org/news-insights/bimco-news/",
-  "last_crawled_at": "2026-12-19T12:44:52+08:00",
-  "last_success_at": "2026-12-19T12:44:52+08:00",
+  "last_crawled_at": "2026-12-22T14:18:12+08:00",
+  "last_success_at": "2026-12-22T14:18:12+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "IMO discussions on ship structural rules and wave data prompt industry action",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-structural-rules/",
+      "published_at": "2026-12-21",
+      "summary": "Discussions at the IMO's Maritime Safety Committee (MSC 112) in December 2026 have highlighted important questions concerning the Common Structural Rules (CSR) for bulk carriers and oil tankers, including how changes to classification rules are assessed and whether the wave data used for ship design",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
+    {
+      "title": "New IMO guidance clarifies which life-saving appliance requirements apply to existing ships",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-lsa-code/",
+      "published_at": "2026-12-21",
+      "summary": "The IMO has approved a new circular bringing together the application dates of amendments to the International Life-Saving Appliance (LSA) Code, helping shipowners and surveyors establish which requirements apply to equipment already in service and when newer standards need to be met.",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
+    {
+      "title": "Safe Horizons Survey: Promoting Zero Tolerance for Violence and Harassment at Sea",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-imo-survey/",
+      "published_at": "2026-12-21",
+      "summary": "BIMCO is supporting the dissemination of a global survey for seafarers on preventing and addressing violence and harassment at sea, conducted under the Safe Horizons project at the request of the IMO.  The survey is aimed at all seafarers, irrespective of their nationality, country of residence, are",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
+    {
+      "title": "IMO clarifies fuel requirements for gas carriers and updates cargo safety rules",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-gas-carriers/",
+      "published_at": "2026-12-21",
+      "summary": "Amendments adopted by the IMO clarify which safety requirements apply to gas carriers using alternative fuels, introduce specific safeguards for the use of LPG and ethane as fuel and update the requirements for carrying liquefied carbon dioxide. The changes will enter into force on 1 July 2028, with",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
+    {
+      "title": "BIMCO ESG Network explores the link between crew well-being, ship safety and insurance risk",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-esg-network/",
+      "published_at": "2026-12-21",
+      "summary": "The 11th meeting of the BIMCO ESG Network explored the growing recognition of crew wellbeing as an important factor in maritime safety and insurance risk. The International Union of Marine Insurance (IUMI) introduced a new checklist designed to help insurers consider the human element in their risk ",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
+    {
+      "title": "New ballast water management guidance available to members",
+      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/21-bwm-guide/",
+      "published_at": "2026-12-21",
+      "summary": "The IMO adopted amendments to the Ballast Water Management Convention at the 85th session of its Marine Environment Protection Committee (MEPC 85). These changes are due to enter into force on 1 May 2029 and will affect how you manage ballast water on board your ships.We have published a new guidanc",
+      "tags": [
+        "bimco",
+        "industry",
+        "regulatory"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:12+08:00"
+    },
     {
       "title": "IMO submission on practical implementation of local restrictions on grey water discharges",
       "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/18-imo-grey-water/",
@@ -122,84 +200,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-12-10T22:01:55+08:00"
-    },
-    {
-      "title": "MEPC 85 approves four sets of mandatory amendments as well as progressing on other matters",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/09-mepc85-other-news/",
-      "published_at": "2026-12-09",
-      "summary": "Whilst much attention was focussed on mid-term measure on GHG emissions, the 85th meeting of the IMO’s Marine Environment Protection Committee (MEPC 85) approved four sets of mandatory instruments as well as agreeing to move forward on issues related to underwater radiated noise and biodiversity bey",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:55+08:00"
-    },
-    {
-      "title": "Leadership Perspective: What endures when everything else changes?",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/08-leadership-perspective/",
-      "published_at": "2026-12-08",
-      "summary": "This article by BIMCO Secretary General &amp; CEO David Loosley was originally sent to the CEOs of all BIMCO member companies and organisations on 2 December 2026.",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:55+08:00"
-    },
-    {
-      "title": "BIMCO supports IMO guidance on managing ammonia effluent on board and ashore",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/12/08-ammonia/",
-      "published_at": "2026-12-08",
-      "summary": "BIMCO has joined Singapore, South Africa and the Republic of Korea in proposing how IMO should develop guidelines for managing ammonia effluent from ammonia-fuelled ships. The proposal suggests each option being assessed from the point the effluent is generated through to its final destination. Rout",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:55+08:00"
-    },
-    {
-      "title": "\"Your membership contribution is £5 and 5 shillings...\"",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/26-marfin-100-years/",
-      "published_at": "2026-11-26",
-      "summary": "It’s not every day that we can help celebrate a member’s 100th anniversary in business – and what’s more, 100 years of BIMCO membership.&nbsp;\nMarfin Management, based in Monaco, manages and operates nine handy and supramax ships, all named after their founder, Ante Topić. And while the past has for",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-28T15:20:09+08:00"
-    },
-    {
-      "title": "EU Tanker Sale and Resale Restrictions Clause 2026 available to support compliance in tanker sales",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-tanker-resale-clause/",
-      "published_at": "2026-11-25",
-      "summary": "The clause provides sellers with a contractual framework for obtaining information from buyers, restricting onward sales and transfers to Russia, and addressing breach. It is designed for use in tanker sale and purchase agreements alongside a general sanctions clause.\nThe EU’s 20th Package of Sancti",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-25T15:59:08+08:00"
-    },
-    {
-      "title": "Tanker safety experts share lessons on engine room fires",
-      "url": "https://www.bimco.org/news-insights/bimco-news/2026/11/25-tanker-fires/",
-      "published_at": "2026-11-25",
-      "summary": "Small defects can turn into serious engine room fires. That was the main message when members of BIMCO's Tanker Safety Network met on 29 October 2026.&nbsp;\nThe meeting was chaired by Abhijith Balakrishnan of Scorpio Group, with Pranesh Kumar of Hafnia as co-chair. Nitin Chawla of Scorpio gave a pre",
-      "tags": [
-        "bimco",
-        "industry",
-        "regulatory"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-28T15:20:09+08:00"
     }
   ]
 }

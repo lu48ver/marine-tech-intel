@@ -2,10 +2,24 @@
   "source_id": "classnk",
   "source_name": "ClassNK Topics",
   "source_url": "https://www.classnk.com/hp/en/info_service/imo_and_iacs/index.html",
-  "last_crawled_at": "2026-12-19T12:44:43+08:00",
-  "last_success_at": "2026-12-19T12:44:43+08:00",
+  "last_crawled_at": "2026-12-22T14:18:03+08:00",
+  "last_success_at": "2026-12-22T14:18:03+08:00",
   "crawl_status": "success",
   "items": [
+    {
+      "title": "Preliminary Report of MSC112 (Dec. 2026)",
+      "url": "https://www.classnk.com/hp/pdf/info_service/imo_and_iacs/MSC112_sumE.pdf",
+      "published_at": "2026-12-01",
+      "summary": "",
+      "tags": [
+        "imo",
+        "iacs",
+        "regulatory",
+        "msc"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-22T14:18:03+08:00"
+    },
     {
       "title": "Preliminary Report of MEPC85 (Dec. 2026)",
       "url": "https://www.classnk.com/hp/pdf/info_service/imo_and_iacs/MEPC85_sumE.pdf",
@@ -355,24 +369,6 @@
       "watch_topics": [
         "cii_ets"
       ]
-    },
-    {
-      "title": "Outcome of MSC103 (May 2021)",
-      "url": "https://www.classnk.com/hp/pdf/tech_info/tech_img/T1241e.pdf",
-      "published_at": "2021-05-01",
-      "summary": "",
-      "tags": [
-        "imo",
-        "iacs",
-        "regulatory",
-        "msc"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2021-05-01",
-      "summary_zh": "在2021年5月舉行的第103屆海事安全委員會（MSC 103）會議中，通過了幾項強制性要求，包括要求在多艙貨船上安裝水位檢測器，以及對SOLAS章節III和LSA法規的修訂，這些修訂將於2024年1月1日生效。此外，會議還批准了固定二氧化碳滅火系統的維護和檢查指導方針的修訂，並討論了海事自主水面船舶的安全要求。",
-      "importance": "action",
-      "category": "regulation",
-      "watch_topics": []
     }
   ]
 }
