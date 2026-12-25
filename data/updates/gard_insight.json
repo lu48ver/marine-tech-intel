@@ -2,8 +2,8 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-22T14:18:06+08:00",
-  "last_success_at": "2026-12-22T14:18:06+08:00",
+  "last_crawled_at": "2026-12-25T13:30:50+08:00",
+  "last_success_at": "2026-12-25T13:30:50+08:00",
   "crawl_status": "success",
   "items": [
     {
@@ -59,56 +59,133 @@
       "first_seen_at": "2026-12-10T22:01:49+08:00"
     },
     {
-      "title": "Fatigue at sea: Looking beyond rest hours",
-      "url": "https://gard.no/en/insights/fatigue-at-sea-looking-beyond-rest-hours/",
-      "published_at": "2026-11-25",
-      "summary": "Rest-hour requirements and other established approaches to managing fatigue are important, but they do not necessarily tell the whole story. Could wearables and other monitoring technology help identify and ultimately reduce the risk of fatigue-related incidents at sea?",
+      "title": "New CINS Operational Guidelines for Lithium-Ion Batteries Shipped Under SP188",
+      "url": "https://gard.no/en/insights/new-cins-operational-guidelines-for-lithium-ion-batteries-shipped-under-sp188/",
+      "published_at": "2026-11-04",
+      "summary": "The Cargo Incident Network System (CINS) has now released Operational Guidelines for Lithium-Ion Batteries Shipped Under SP188 (Special Provision 188 of the IMDG Code).",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-11-28T15:20:02+08:00"
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
     },
     {
-      "title": "War-related pollution: who pays?",
-      "url": "https://gard.no/en/insights/war-related-pollution-who-pays/",
-      "published_at": "2026-11-23",
-      "summary": "Recent geopolitical tensions have prompted some authorities to require ships to demonstrate that adequate insurance arrangements are in place to respond to an oil spill, including incidents caused by hostile acts. But does a Blue Card mean the P&I Club will cover pollution costs caused by war? Not n",
+      "title": "India introduces new requirements for ships in coastal waters",
+      "url": "https://gard.no/en/insights/india-introduces-new-requirements-for-ships-in-coastal-waters/",
+      "published_at": "2026-10-21",
+      "summary": "Foreign ships calling at Indian ports, operating in Indian coastal waters or transiting those waters may fall within an expanded regulatory regime. A transition period applies to specified additional requirements until 1 April 2027.",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-11-25T15:59:01+08:00"
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
     },
     {
-      "title": "Mediation in shipping disputes: an opportunity worth taking",
-      "url": "https://gard.no/en/insights/mediation-in-shipping-disputes-an-opportunity-worth-taking/",
-      "published_at": "2026-11-18",
-      "summary": "Mediation can resolve a commercial dispute before legal costs and management time escalate. Yet in shipping, where arbitration remains the usual route for many disputes, mediation may still be an underused option.",
+      "title": "New Fire Drill Guidelines for Vehicle Carrying Vessels",
+      "url": "https://gard.no/en/insights/new-fire-drill-guidelines-for-vehicle-carrying-vessels/",
+      "published_at": "2026-10-20",
+      "summary": "The Vehicle Carrier Safety Forum (VCSF) has published Fire Drill Guidelines for Vehicle Carrying Vessels, providing operators with a structured framework for the development and conduct of fire response drills on board vehicles carrying vessels.",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-11-19T14:56:10+08:00"
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
     },
     {
-      "title": "Electric shock: a hidden danger in everyday shipboard work",
-      "url": "https://gard.no/en/insights/electric-shock-a-hidden-danger-in-everyday-shipboard-work/",
-      "published_at": "2026-11-02",
-      "summary": "Electricity is essential to shipboard operations, but an electrical fault or unsafe working practice can have fatal consequences. Gard cases show that serious electric shocks often happen during familiar jobs such as when using portable lights, grinding or welding tools or repairing electrical equip",
+      "title": "Loss of bridge control: Human failure is normal - context is key",
+      "url": "https://gard.no/en/insights/loss-of-bridge-control-human-failure-is-normal-context-is-key/",
+      "published_at": "2026-10-19",
+      "summary": "When bridge control is lost in a functioning system, it can be easy to blame human error. But accidents rarely happen because of one mistake alone. Procedures, system design, fatigue, workload, communication and established ways of working can all set people up to fail. Understanding context is key ",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-11-04T13:49:31+08:00"
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
+    },
+    {
+      "title": "Cyber security controls for existing ships",
+      "url": "https://gard.no/en/insights/cyber-security-controls-for-existing-ships/",
+      "published_at": "2026-10-05",
+      "summary": "While mandatory cyber resilience requirements primarily apply to newbuilds, cyber threats affect ships regardless of age. IACS Recommendation No. 194 provides a practical baseline for strengthening cyber security controls across existing fleets.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
+    },
+    {
+      "title": "Loss of bridge control in functioning systems",
+      "url": "https://gard.no/en/insights/loss-of-bridge-control-in-functioning-systems/",
+      "published_at": "2026-09-28",
+      "summary": "Effective control of a vessel can sometimes be lost even when equipment is working. In this article, we see how control settings applied by the crew can lead to serious accidents. In an era of increasingly sophisticated bridges and integrated systems, the accidents serve as a stark reminder of risks",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-25T13:30:50+08:00"
+    },
+    {
+      "title": "Collisions with fishing vessels: Chinese waters remain a hotspot",
+      "url": "https://gard.no/en/insights/collisions-with-fishing-vessels-chinese-waters-remain-a-hotspot/",
+      "published_at": "2026-09-14",
+      "summary": "Gard’s claims data shows that half of 65 collisions involving fishing vessels occurred in Chinese waters. The risk is particularly high when seasonal fishing bans are lifted, and large numbers of fishing vessels return to sea.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-25T13:30:50+08:00",
+      "summary_zh": "Gard理賠數據顯示，65起涉及漁船碰撞事故中有半數發生於中國水域。禁漁期結束後大量漁船同時出海，碰撞風險尤高。船隊航行於該區應提高警覺並加強瞭望與避碰措施。",
+      "importance": "notice",
+      "category": "safety",
+      "watch_topics": []
+    },
+    {
+      "title": "Loss of bridge control: Calling on back-up modes",
+      "url": "https://gard.no/en/insights/loss-of-bridge-control-calling-on-back-up-modes/",
+      "published_at": "2026-09-04",
+      "summary": "A loss of bridge control, typically of steering, can have severe consequences for people, property and the environment. In confined or congested waters, where immediate hazards, such as shallows, other vessels and objects are in close proximity, crew response time and measures are critical. Seconds ",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-25T13:30:50+08:00",
+      "summary_zh": "舵機故障導致駕駛台控制失效,可能造成人命、財產與環境嚴重後果。在受限或繁忙水域中,由於淺灘、其他船舶及障礙物鄰近,船員應變時間與處置措施至關重要,反應時間常以秒計。",
+      "importance": "notice",
+      "category": "safety",
+      "watch_topics": []
+    },
+    {
+      "title": "AIS-assisted collisions: The risks of over-reliance",
+      "url": "https://gard.no/en/insights/ais-assisted-collisions-overreliance-risk/",
+      "published_at": "2026-07-14",
+      "summary": "AIS has evolved into an important safety aid for situational awareness and even collision avoidance. However, this evolution also brings new risks, and over-reliance on AIS may, in some cases, contribute to incidents rather than prevent them.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-25T13:30:50+08:00",
+      "summary_zh": "AIS雖然已成為重要的安全輔助工具，但過度依賴AIS可能在某些情況下導致事故，而非預防事故。",
+      "importance": "notice",
+      "category": "safety",
+      "watch_topics": []
     },
     {
       "title": "Beyond Specification: Bunker Claims Insights, Early 2026",
@@ -128,86 +205,18 @@
       "watch_topics": []
     },
     {
-      "title": "Heavy weather risks at anchor, waiting off and entering port",
-      "url": "https://gard.no/en/insights/heavy-weather-risks-at-anchor-waiting-off-and-entering-port/",
-      "published_at": "2026-03-24",
-      "summary": "In the last of our series on heavy weather risks, this article turns to port arrival and entry scenarios, which remain a vulnerable phase of a voyage. If heavy weather strikes in this phase there are heightened risks to be managed.",
+      "title": "World’s largest ECA adopted by the IMO",
+      "url": "https://gard.no/en/insights/worlds-largest-eca-adopted-by-the-imo/",
+      "published_at": "2026-06-09",
+      "summary": "A new emission control area (ECA) in the North-East Atlantic Ocean has been formally adopted by the IMO, tightening air emission requirements across a large part of European waters and linking existing ECAs in Europe to the Canadian Arctic ECA.",
       "tags": [
         "gard",
         "p&i",
         "insight"
       ],
       "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:49+08:00"
-    },
-    {
-      "title": "Heavy weather at sea: managing risks on passage",
-      "url": "https://gard.no/en/insights/heavy-weather-at-sea-managing-risks-on-passage/",
-      "published_at": "2026-03-05",
-      "summary": "Continuing our series on heavy weather risks, this article turns to the sea passage, when vessels may be more exposed to sustained or deteriorating conditions. We examine scenarios, decision points and operational pressures  that can turn heavy weather into a potential casualty.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:49+08:00",
-      "summary_zh": "在海上航行中，船隻可能面臨持續或惡化的天氣條件。本文探討了可能導致重型天氣成為潛在事故的情境、決策點和操作壓力。",
-      "importance": "notice",
-      "category": "safety",
-      "watch_topics": []
-    },
-    {
-      "title": "Heavy weather risks in and leaving port",
-      "url": "https://gard.no/en/insights/heavy-weather-risks-in-and-leaving-port/",
-      "published_at": "2026-02-19",
-      "summary": "Heavy weather poses significant risks for vessels in port, from mooring failures to challenges in safe departure. Investigations show how quickly situations can escalate, with serious consequences for the ship and those onboard.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:49+08:00"
-    },
-    {
-      "title": "Riding the storm: Managing heavy weather risks",
-      "url": "https://gard.no/en/insights/riding-the-storm-managing-heavy-weather-risks/",
-      "published_at": "2026-02-10",
-      "summary": "As storm seasons intensify and climate change drives more extreme maritime weather, it is increasingly important to manage heavy weather risks. This article – the first in a series – explores the operational factors relevant to keeping ships and those on board out of harm’s way.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:49+08:00"
-    },
-    {
-      "title": "Hydrodynamic forces when transiting narrow waterways – don’t lose control",
-      "url": "https://gard.no/en/insights/hydrodynamic-forces-when-transiting-narrow-waterways-dont-lose-control/",
-      "published_at": "2025-09-18",
-      "summary": "Transiting narrow waterways is never routine. Subtle hydrodynamic forces like bank effect, squat, and ship interaction, can quickly turn a controlled passage into a dangerous situation.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-04T21:19:13+08:00"
-    },
-    {
-      "title": "Third party requests for verification of bills of lading and other shipping documents",
-      "url": "https://gard.no/en/insights/third-party-requests-for-verification-bills-lading-other-shipping-documents/",
-      "published_at": "2015-03-26",
-      "summary": "Gard Members and clients are often contacted by third parties trying to investigate the validity of shipping documents. It can be confusing or worrying for a vessel owner to receive such questions by email without warning. This Insight gives some guidance on how to approach such requests.",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-11-19T14:56:10+08:00"
+      "first_seen_at": "2026-12-25T13:30:50+08:00",
+      "summary_zh": "國際海事組織（IMO）正式採納了位於北東大西洋的新排放控制區（ECA），加強了歐洲水域大部分地區的空氣排放要求，並將歐洲現有的ECA與加拿大北極ECA連接起來。"
     }
   ]
 }
