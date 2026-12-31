@@ -2,8 +2,8 @@
   "source_id": "gard_insight",
   "source_name": "Gard Insight",
   "source_url": "https://www.gard.no/insights",
-  "last_crawled_at": "2026-12-28T13:45:54+08:00",
-  "last_success_at": "2026-12-28T13:45:54+08:00",
+  "last_crawled_at": "2026-12-31T13:51:36+08:00",
+  "last_success_at": "2026-12-31T13:51:36+08:00",
   "crawl_status": "success",
   "items": [
     {
@@ -31,32 +31,6 @@
       ],
       "topic_ids": [],
       "first_seen_at": "2026-12-16T19:32:54+08:00"
-    },
-    {
-      "title": "Rejected bagged cargo: When there is nowhere to go",
-      "url": "https://gard.no/en/insights/rejected-bagged-cargo-when-there-is-nowhere-to-go/",
-      "published_at": "2026-12-11",
-      "summary": "When cargo is rejected at the discharge port and still not formally abandoned, shipowners may find themselves in a challenging situation. A recent Gard case involving damaged rice shows how quickly the situation can become complicated, and why early action is essential to finding a safe and lawful s",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-13T20:55:16+08:00"
-    },
-    {
-      "title": "Managing heavy weather risks: Learning from accidents",
-      "url": "https://gard.no/en/insights/managing-heavy-weather-risks-learning-from-accidents/",
-      "published_at": "2026-12-09",
-      "summary": "As we look ahead to the northern winter storm season, it's a good time to look back at what can be learnt from accidents involving heavy weather. Investigations remind us of the importance of preparation, timely decisions, and effective support between ship and shore. Gard's four-part series on mana",
-      "tags": [
-        "gard",
-        "p&i",
-        "insight"
-      ],
-      "topic_ids": [],
-      "first_seen_at": "2026-12-10T22:01:49+08:00"
     },
     {
       "title": "New CINS Operational Guidelines for Lithium-Ion Batteries Shipped Under SP188",
@@ -217,6 +191,32 @@
       "topic_ids": [],
       "first_seen_at": "2026-12-25T13:30:50+08:00",
       "summary_zh": "國際海事組織（IMO）正式採納了位於北東大西洋的新排放控制區（ECA），加強了歐洲水域大部分地區的空氣排放要求，並將歐洲現有的ECA與加拿大北極ECA連接起來。"
+    },
+    {
+      "title": "Shipping and biodiversity: here’s how marine insurance can help",
+      "url": "https://gard.no/en/insights/shipping-and-biodiversity-heres-how-marine-insurance-can-help/",
+      "published_at": "2026-01-15",
+      "summary": "As the High Seas Treaty is now entering into force, Gard’s Björn Alfthan and Elizabeth Joseph offer their thoughts on what marine insurance can do to support and protect ocean biodiversity.",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-31T13:51:36+08:00"
+    },
+    {
+      "title": "The key factors that influence safety at sea",
+      "url": "https://gard.no/en/insights/the-key-factors-that-influence-safety-at-sea/",
+      "published_at": "2025-05-15",
+      "summary": "Safety in the maritime industry is often associated with regulations, compliance, check lists and procedures. But Dr. Torkel Soma of SAYFR believes that a vital piece of the safety puzzle is often missing: how organisations deal with failure. In this conversation, he shares why the ability to learn ",
+      "tags": [
+        "gard",
+        "p&i",
+        "insight"
+      ],
+      "topic_ids": [],
+      "first_seen_at": "2026-12-31T13:51:36+08:00"
     }
   ]
 }
